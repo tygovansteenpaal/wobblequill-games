@@ -78,5 +78,5 @@
   p { margin-top: 26px; font-size: 15px; color: #bbb; line-height: 1.6; opacity: 0; animation: fade 1s .7s forwards; max-width: 420px; }
   @keyframes up { to { transform: none; } }
   @keyframes fade { to { opacity: 1; } }
-  @media (max-width: 800px) { h1 { font-size: 8vw; } }
+  @media (max-width: 800px) { h1 { font-size: 6.8vw; } }
 </style>
