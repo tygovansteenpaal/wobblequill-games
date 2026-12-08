@@ -1,4 +1,3 @@
-// Wobblequill Games is a fictional studio. The games and their details are invented.
 
 export interface Game {
   id: string

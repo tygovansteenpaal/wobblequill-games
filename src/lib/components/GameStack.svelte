@@ -4,7 +4,6 @@
 
   let cards: HTMLElement[] = $state([])
 
-  // Each card shrinks and darkens as the next one slides over it.
   onMount(() => {
     const update = () => {
       cards.forEach((card, i) => {

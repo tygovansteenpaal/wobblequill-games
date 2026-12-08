@@ -2,7 +2,6 @@
   import { onMount } from 'svelte'
   import { games, image } from '../data'
 
-  // x, y (vw / vh), width, height (vw), rotation
   const layout = [
     [4, 10, 17, 12, -12], [18, 62, 13, 10, 8], [42, 4, 10, 14, 4], [74, 6, 18, 13, -8],
     [4, 50, 11, 8, 10], [78, 42, 15, 11, 6], [70, 74, 19, 12, -4], [44, 80, 10, 9, 12],
