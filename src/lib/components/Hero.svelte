@@ -72,12 +72,12 @@
   .card { position: absolute; border-radius: 14px; box-shadow: 0 30px 60px rgba(0,0,0,.6); overflow: hidden; will-change: transform; background-size: cover; background-position: center; }
   .card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(130deg, rgba(255,255,255,.22), transparent 40%); }
   .copy { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; z-index: 5; pointer-events: none; padding: 0 16px; }
-  h1 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(34px,7.4vw,116px); line-height: .9; text-transform: uppercase; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
+  h1 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(28px,6.6vw,116px); line-height: .9; text-transform: uppercase; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
   h1 span { display: block; overflow: hidden; }
   h1 b { display: block; transform: translateY(105%); animation: up 1.1s cubic-bezier(.2,.8,.2,1) forwards; }
   h1 span:nth-child(2) b { animation-delay: .15s; }
   p { margin-top: 26px; font-size: 15px; color: #bbb; line-height: 1.6; opacity: 0; animation: fade 1s .7s forwards; max-width: 420px; }
   @keyframes up { to { transform: none; } }
   @keyframes fade { to { opacity: 1; } }
-  @media (max-width: 800px) { h1 { font-size: 9.5vw; } }
+  @media (max-width: 800px) { h1 { font-size: 8vw; } }
 </style>
