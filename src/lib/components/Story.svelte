@@ -23,7 +23,7 @@
   <div class="big" bind:this={el}>
     {#each letters as ch, i}<span class:lit={i < lit}>{ch}</span>{/each}
   </div>
-  <p>Unscripted Games is a fictional studio of five people in a converted print shop. We keep our games small, our teams smaller and our crunch at zero.</p>
+  <p>Wobblequill Games is a fictional studio of five people in a converted print shop. We keep our games small, our teams smaller and our crunch at zero.</p>
 </section>
 
 <style>

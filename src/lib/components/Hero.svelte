@@ -61,7 +61,7 @@
     ></a>
   {/each}
   <div class="copy">
-    <h1><span><b>Unscripted</b></span><span><b>Games</b></span></h1>
+    <h1><span><b>Wobblequill</b></span><span><b>Games</b></span></h1>
     <p>A small independent studio making short, strange and finished games.</p>
   </div>
 </section>

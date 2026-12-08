@@ -3,7 +3,7 @@
 </script>
 
 <header>
-  <a class="logo" href="#top"><img src={image('ug-logo.jpg')} alt="Unscripted Games logo" />UNSCRIPTED GAMES</a>
+  <a class="logo" href="#top"><img src={image('wq-logo.jpg')} alt="Wobblequill Games logo" />WOBBLEQUILL GAMES</a>
   <nav class="pill menu">
     <a href="#games">Games</a><a href="#studio">Studio</a><a href="#process">Process</a>
   </nav>

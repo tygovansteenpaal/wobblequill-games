@@ -1,10 +1,10 @@
-# Unscripted Games
+# Wobblequill Games
 
-A concept site for **Unscripted Games**, a fictional independent game studio. The studio and its four games are made up.
+A concept site for **Wobblequill Games**, a fictional independent game studio. The studio and its four games are made up.
 
-**Live:** https://tygovansteenpaal.github.io/unscripted-games/
+**Live:** https://tygovansteenpaal.github.io/wobblequill-games/
 
-![Unscripted Games](public/images/ug-driftwood.jpg)
+![Wobblequill Games](public/images/ug-driftwood.jpg)
 
 ## Stack
 

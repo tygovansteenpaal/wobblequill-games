@@ -1,4 +1,4 @@
-// Unscripted Games is a fictional studio. The games and their details are invented.
+// Wobblequill Games is a fictional studio. The games and their details are invented.
 
 export interface Game {
   id: string
@@ -47,4 +47,4 @@ export const process = [
 export const genres = ['Cozy', 'Arcade', 'Puzzle', 'Strategy', 'Co-op']
 export const tools = ['Godot', 'Three.js', 'Blender', 'Aseprite', 'FMOD', 'TypeScript', 'C#']
 
-export const repo = 'https://github.com/tygovansteenpaal/unscripted-games'
+export const repo = 'https://github.com/tygovansteenpaal/wobblequill-games'

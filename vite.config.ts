@@ -2,6 +2,6 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/unscripted-games/',
+  base: '/wobblequill-games/',
   plugins: [svelte()],
 })
